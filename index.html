@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatimah Almarzooq | Data Analyst</title>
+
+  <style>
+    /* Reset */
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family:'Segoe UI', Tahoma, sans-serif; line-height:1.7; color:#1f2937; background:#f8fafc;}
+
+    /* Navbar */
+    nav {
+      position: sticky;
+      top:0;
+      background:#fff;
+      border-bottom:1px solid #e5e7eb;
+      z-index:1000;
+    }
+    nav .nav-container {
+      max-width:1100px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:16px 20px;
+    }
+    nav .logo {font-weight:bold; font-size:20px; color:#2563eb;}
+    nav ul {list-style:none; display:flex; gap:20px;}
+    nav ul li {font-weight:500; color:#1f2937;}
+
+    /* Hero */
+    .hero {
+      max-width:1100px;
+      margin:auto;
+      padding:100px 20px 60px;
+      display:flex;
+      flex-direction:column;
+      gap:20px;
+    }
+    .hero h1 {font-size:42px; color:#1f2937;}
+    .hero h2 {font-size:22px; color:#2563eb; font-weight:500;}
+    .hero p {max-width:650px; color:#374151;}
+    .hero .contact-info {color:#374151;}
+
+    /* Sections */
+    section {max-width:1100px; margin:auto; padding:60px 20px;}
+    section h3 {font-size:28px; margin-bottom:24px; color:#1f2937;}
+
+    /* Skills */
+    .skills {display:flex; flex-wrap:wrap; gap:12px;}
+    .skill {background:#e0f2fe; color:#1e40af; padding:10px 16px; border-radius:20px; font-size:14px;}
+
+    /* Projects */
+    .projects {display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px;}
+    .project {background:#fff; border:1px solid #e5e7eb; border-radius:8px; padding:20px; box-shadow:0 2px 6px rgba(0,0,0,0.05);}
+    .project h4 {margin-bottom:10px; font-size:18px; color:#1f2937;}
+    .project p {color:#374151;}
+    .project strong {color:#2563eb;}
+
+    /* Contact */
+    .contact p {margin-bottom:8px; color:#374151;}
+
+    /* Footer */
+    footer {
+      margin-top:80px;
+      padding:30px 20px;
+      text-align:center;
+      color:#6b7280;
+      border-top:1px solid #e5e7eb;
+      font-size:14px;
+    }
+
+    /* Responsive adjustments */
+    @media(max-width:768px){
+      .hero h1 {font-size:36px;}
+      .hero h2 {font-size:20px;}
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo">Fatimah Almarzooq</div>
+      <ul>
+        <li>About</li>
+        <li>Skills</li>
+        <li>Projects</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Fatimah Almarzooq</h1>
+    <h2>Data Analyst</h2>
+    <p>
+      Data Analyst with over 5 years of experience in statistical analysis and data visualization.
+      Skilled in SPSS, Excel, Power BI, and Python to transform data into actionable insights
+      supporting strategic decision-making.
+    </p>
+    <p class="contact-info">
+      📍 Jeddah, Saudi Arabia<br/>
+      📞 0556164484<br/>
+      📧 fatima.saleh.almarzouq@gmail.com
+    </p>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <h3>About</h3>
+    <p>
+      I hold a Bachelor’s degree in Statistics and have extensive experience working with large
+      datasets, performing descriptive and inferential statistical analysis, and building
+      dashboards for management and operational teams.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h3>Skills</h3>
+    <div class="skills">
+      <div class="skill">SPSS</div>
+      <div class="skill">Excel</div>
+      <div class="skill">Power BI</div>
+      <div class="skill">Python</div>
+      <div class="skill">Data Cleaning</div>
+      <div class="skill">Statistical Analysis</div>
+      <div class="skill">Dashboard Design</div>
+      <div class="skill">KPI Development</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h3>Projects</h3>
+    <div class="projects">
+      <div class="project">
+        <h4>Sales Performance Dashboard</h4>
+        <p>
+          Built interactive Power BI dashboards to monitor sales trends, revenue,
+          and product performance.
+        </p>
+        <p><strong>Tools:</strong> Excel, Power BI, Python</p>
+      </div>
+
+      <div class="project">
+        <h4>Employee Performance & KPI Analysis</h4>
+        <p>
+          Developed KPIs and dashboards to support HR performance evaluation
+          and decision-making.
+        </p>
+        <p><strong>Tools:</strong> SPSS, Excel, Power BI</p>
+      </div>
+
+      <div class="project">
+        <h4>Statistical Survey Analysis</h4>
+        <p>
+          Conducted descriptive and inferential analysis on survey datasets
+          and summarized insights for stakeholders.
+        </p>
+        <p><strong>Tools:</strong> SPSS, Python</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h3>Contact</h3>
+    <p>Email: fatima.saleh.almarzouq@gmail.com</p>
+    <p>Phone: 0556164484</p>
+    <p>Location: Jeddah, Saudi Arabia</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Fatimah Almarzooq
+  </footer>
+
+</body>
+</html>
